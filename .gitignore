@@ -20,3 +20,10 @@ data/*.rds
 .Ruserdata
 .DS_Store
 Thumbs.db
+data/*.rds
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+Thumbs.db
