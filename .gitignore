@@ -1,0 +1,22 @@
+
+# R temporary files
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio temporary files
+.Rproj.user/
+
+# Local data files
+data/*.rds
+
+# Operating system files
+.DS_Store
+Thumbs.db
+data/*.rds
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+Thumbs.db
